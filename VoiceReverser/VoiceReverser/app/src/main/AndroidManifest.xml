@@ -5,7 +5,8 @@
 
     <application
         android:allowBackup="true"
-        android:label="Voice Reverser"
+        android:icon="@mipmap/ic_launcher"
+        android:label="Back Talk"
         android:theme="@style/AppTheme">
 
         <activity
